@@ -1228,7 +1228,7 @@ const handleInputChange = (key: string, value: string | number | boolean) => {
             </span>
             <span className="flex items-center gap-1">
               <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
-              Asset Hub Polkadot
+              Somina
             </span>
             <span className="flex items-center gap-1">
               <div className="w-2 h-2 bg-purple-500 rounded-full"></div>

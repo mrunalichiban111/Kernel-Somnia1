@@ -13,10 +13,10 @@ export function WobbleCardDemo() {
       >
         <div className="max-w-xs relative z-10">
           <h2 className="text-left text-balance text-base md:text-xl lg:text-3xl font-semibold tracking-[-0.015em] text-white">
-             Kernel AI powers the entire Polkadot ecosystem
+             Kernel AI powers the entire Somnia ecosystem
           </h2>
           <p className="mt-4 text-left text-base/6 text-neutral-200">
-           With over 50+ smart contract templates and AI-driven development tools, Kernel AI is the premier IDE for Polkadot AssetHub developers.
+           With over 50+ smart contract templates and AI-driven development tools, Kernel AI is the premier IDE for Somnia developers.
           </p>
         </div>
         
@@ -60,10 +60,10 @@ export function WobbleCardDemo() {
       <WobbleCard containerClassName="col-span-1 lg:col-span-3 min-h-[500px] lg:min-h-[600px] xl:min-h-[300px]">
         <div className="max-w-sm relative z-10">
           <h2 className="max-w-sm md:max-w-lg text-left text-balance text-base md:text-xl lg:text-3xl font-semibold tracking-[-0.015em] text-white">
-           Build blazing-fast production-ready smart contracts on Polkadot AssetHub today!
+           Build blazing-fast production-ready smart contracts on Somnia today!
           </h2>
           <p className="mt-4 max-w-[26rem] text-left text-base/6 text-neutral-200">
-          With over 50+ smart contract templates and AI-driven development tools, Kernel AI is the premier IDE for Polkadot AssetHub developers.
+          With over 50+ smart contract templates and AI-driven development tools, Kernel AI is the premier IDE for Somnia developers.
           </p>
         </div>
         

@@ -5,13 +5,12 @@ import { cn } from "@/lib/utils"
 import { MarqueeCards } from "@/components/ui/MarqueeCards"
 import Footer from "@/components/home/Footer"
 import { motion } from "framer-motion"
-import { ArrowRight,Play } from "lucide-react"
+import { ArrowRight, Play } from "lucide-react"
 import { WobbleCardDemo } from "@/components/WobbleCard"
 import { FeaturesSectionDemo } from "@/components/Featuresection"
 import { HeroScrollDemo } from "@/components/HeroScrollDemo"
 import { Cover } from "@/components/ui/cover"
 import Link from "next/link"
-
 
 export default function Home() {
   // Add smooth scroll behavior
@@ -24,8 +23,7 @@ export default function Home() {
 
   return (
     <div className="bg-[#0a0a0a] min-h-screen">
-      
-      {/* Hero Section - Enhanced with uniform background */}
+      {/* Hero Section */}
       <section className="relative flex h-[70vh] w-full overflow-hidden antialiased md:items-center md:justify-center bg-[#0a0a0a]">
         {/* Subtle grid pattern */}
         <div
@@ -35,12 +33,12 @@ export default function Home() {
           )}
         />
 
-        {/* Enhanced spotlight with better positioning */}
+        {/* Spotlight */}
         <div className="absolute inset-0">
           <Spotlight />
         </div>
 
-        {/* Subtle radial gradient for depth */}
+        {/* Depth Gradient */}
         <div className="absolute inset-0 bg-gradient-radial from-purple-900/5 via-transparent to-transparent opacity-50" />
 
         <motion.div
@@ -55,18 +53,19 @@ export default function Home() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.3, duration: 1, ease: "easeOut" }}
           >
-            Welcome to <Cover>Kerenel</Cover>
+            Welcome to <Cover>Kernel</Cover>
           </motion.h1>
+
           <motion.p
             className="mx-auto mt-8 max-w-2xl text-center text-xl font-light text-neutral-400 leading-relaxed"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6, duration: 1 }}
           >
+
             Build, deploy, and collaborate on decentralized projects with ease. The future of blockchain development is
             here.
           </motion.p>
-
           <motion.div
             className="mt-12 flex flex-col sm:flex-row justify-center gap-4 items-center"
             initial={{ opacity: 0, y: 20 }}
@@ -98,16 +97,17 @@ export default function Home() {
           </motion.div>
         </motion.div>
 
-        {/* Smooth transition to next section */}
+        {/* Transition */}
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#0a0a0a] to-transparent" />
       </section>
-<FeaturesSectionDemo/>      
 
-<HeroScrollDemo/>
+      {/* Features */}
+      <FeaturesSectionDemo />
 
-      {/* Contracts Section - Enhanced with better spacing */}
+      <HeroScrollDemo />
+
+      {/* Contracts Section */}
       <section className="relative py-32 px-6 sm:px-12 overflow-hidden bg-[#0a0a0a]">
-        {/* Subtle background pattern */}
         <div className="absolute inset-0 opacity-[0.02]">
           <div className="absolute inset-0 bg-gradient-to-br from-purple-500 via-transparent to-indigo-500" />
         </div>
@@ -120,16 +120,15 @@ export default function Home() {
           viewport={{ once: true }}
         >
           <h2 className="text-5xl md:text-6xl font-bold text-center mb-16 bg-gradient-to-b from-white to-neutral-400 bg-clip-text text-transparent">
-            Explore Our Contracts
+            Explore Somnia Smart Contracts
           </h2>
           <MarqueeCards />
         </motion.div>
       </section>
 
-      {/* CTA Section - Enhanced with modern styling */}
+      {/* CTA Section */}
       <section className="relative py-32 px-6 sm:px-12 bg-[#0a0a0a]">
-      <WobbleCardDemo/>
-      
+        <WobbleCardDemo />
       </section>
 
       {/* Footer */}
@@ -137,4 +136,3 @@ export default function Home() {
     </div>
   )
 }
-
